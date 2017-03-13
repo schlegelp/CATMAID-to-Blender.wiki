@@ -22,6 +22,7 @@ Once you have done that and the connection was successful, all buttons should ha
 ![screen shot 2017-03-13 at 11 40 12](https://cloud.githubusercontent.com/assets/7161148/23852865/da035938-07e1-11e7-872f-d3d61b561fc4.png)
 
 Clicking on OK will start the import:
+
 ![screen shot 2017-03-13 at 11 51 25](https://cloud.githubusercontent.com/assets/7161148/23853238/96658d20-07e3-11e7-93af-a716e8bba1db.png)
 ![screen shot 2017-03-13 at 11 51 38](https://cloud.githubusercontent.com/assets/7161148/23853241/9a809260-07e3-11e7-842b-8ef250ef45d8.png)
 
