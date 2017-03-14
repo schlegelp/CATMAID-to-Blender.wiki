@@ -1,4 +1,4 @@
-##Welcome to the CATMAID-to-Blender wiki!
+## Welcome to the CATMAID-to-Blender wiki!
 This Plugin lets you connect to your CATMAID server, import data (i.e. neurons, synapses, etc.) and provides a toolkit to visualise. 
 
 Learning Blender is hard! Here are some **tutorials** that might help:
