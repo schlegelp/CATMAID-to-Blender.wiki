@@ -1,14 +1,14 @@
-#CATMAID-to-Blender - Basic Usage
+# CATMAID-to-Blender - Basic Usage
 *(written for Blender V2.78 and Plugin V5.6)*
 
 In this tutorial you will learn step-by-step how to import neurons, set up a scene and do a first rendering. I will keep it very basic but if you have never used Blender before, I recommend watching a tutorial on how to use Blender first (e.g. [here](https://www.youtube.com/watch?v=LLV7h-WLIx0))
 
 **A general note before we begin: Hovering over any button or entry field will bring up a (hopefully) helpful tooltip**
 
-##Prerequisites
+### Prerequisites
 Please make sure that you have properly installed and configured the CATMAID-to-Blender plugin. If not, please see [here](https://github.com/schlegelp/CATMAID-to-Blender) for instructions.
 
-###1. Importing neuron(s)
+### 1. Importing neuron(s)
 When you start Blender, it should look something like this. You will find the CATMAID-to-Blender plugin in the **Scene** tab (red arrow) under **CATMAID Import**.
 
 ![screen shot](https://cloud.githubusercontent.com/assets/7161148/23852636/ba5eab9c-07e0-11e7-9f1c-4dfc9a16e2a3.png)
@@ -30,7 +30,7 @@ Depending on your CATMAID project's setup, the neurons may have been created out
 
 ![screen shot 2017-03-13 at 11 57 22](https://cloud.githubusercontent.com/assets/7161148/23853394/468d1d26-07e4-11e7-9c7a-4c9d11e27a0c.png)
 
-###2. Setting up the scene
+### 2. Setting up the scene
 There are many ways to skin a cat, so the following is just one way to get a nice render for you neuron(s). First, select the light and the cube (**not** the camera) that came with the default scene by right-clicking and then hit **X** or **DEL** to delete them.
 
 Next, we have to center the camera on our neuron(s). That's because later, we will not render the viewport but rather the point of view from the camera. To do so, either select your neurons, hit **space** and type in **Camera Fit Frame to Selected** to focus the camera on your neurons (see screenshot). Alternatively, select the camera by right-clicking and move it manually to the desired position (**G** (= grab) to move the camera, **R** to rotate).
