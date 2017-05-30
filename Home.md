@@ -3,7 +3,7 @@ This Plugin lets you connect to your CATMAID server, import data (i.e. neurons, 
 
 Learning Blender is hard! Here are some **tutorials** that might help:
 
-1. [Basic introduction: getting a first render of your neurons](/test/)
+1. [Basic introduction: getting a first render of your neurons](https://github.com/schlegelp/CATMAID-to-Blender/wiki/Tutorial:-The-Basics)
 
 
 
