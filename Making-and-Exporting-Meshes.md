@@ -43,9 +43,11 @@ Next, we will generate a mesh that we can fit around our glomerulus. Go to **Add
 
 ![screenshot](https://user-images.githubusercontent.com/7161148/30645136-af6994d2-9e0c-11e7-9ee1-634d836ee77a.png)
 
-Move the sphere such that it roughly centres on the glomerulus.
+Move the sphere such that it roughly centres on the glomerulus and scale it such that it is slightly bigger than the glomeruli (shortcut: **S**). 
 
 ![screenshot](https://user-images.githubusercontent.com/7161148/30645138-af6d6f58-9e0c-11e7-8f4f-5acfb85c5b6a.png)
+
+*Tip:* You should use a mesh with a shape that already bears resemblance to your final product. This includes e.g. scaling the mesh along single axis to make it fit better. In those cases, just make sure that the resolution of your mesh (i.e. the vertex density) is homogenous.
 
 ### 6. Fitting the mesh
 Now we have to make the mesh fit the glomerulus. Go to the **Modifies** panel and add a **Shrinkwrap** modifier. 
